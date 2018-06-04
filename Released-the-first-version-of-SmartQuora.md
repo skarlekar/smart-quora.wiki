@@ -1,1 +1,1 @@
-SmartQuora v1.0 is [here](https://github.com/skarlekar/smart-quora). You will all the instructions to install the latest version of Hyperledger Fabric and the DApp in the [README](https://github.com/skarlekar/smart-quora/README.md). Take it for a spin and drop a line.
+SmartQuora v1.0 is [here](https://github.com/skarlekar/smart-quora). You will all the instructions to install the latest version of Hyperledger Fabric and the DApp in the [README](https://github.com/skarlekar/smart-quora/blob/master/README.md). Take it for a spin and drop a line.
